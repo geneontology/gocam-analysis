@@ -18,4 +18,5 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the lightweight contribution guidelin
 
 ## Analyses
 
-Analyses will be listed here as they are added.
+- [2025-07-29-slimmer](analyses/2025-07-29-slimmer/) — GO-slim distribution and co-occurrence
+  analysis for GO-CAM models

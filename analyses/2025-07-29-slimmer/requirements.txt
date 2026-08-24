@@ -1,0 +1,8 @@
+gocam[oaklib]==0.11.0
+jupyterlab
+matplotlib==3.10.3
+networkx==3.2.1
+numpy==2.0.2
+pandas==2.2.3
+scipy==1.13.1
+seaborn==0.13.2
