@@ -18,5 +18,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the lightweight contribution guidelin
 
 ## Analyses
 
+- [2025-05-04-static-reports](analyses/2025-05-04-static-reports/) — Historical GO-CAM report
+  outputs and their original Make targets
 - [2025-07-29-slimmer](analyses/2025-07-29-slimmer/) — GO-slim distribution and co-occurrence
   analysis for GO-CAM models
